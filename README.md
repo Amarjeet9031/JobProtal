@@ -277,10 +277,8 @@ resume: <file>
 ![this is applicant](image-5.png)
 ![Conditional based through job profile](image-6.png)
 ![Applicant review](image-7.png)
-*Email format
-![When applicant apply job then email received ](image-12.png)
-![Applicant status received when applicant selected](image-10.png)
-![Aplicant Status received when applicant rejected](image-11.png)
+
+
 
 
 * Uml Diagram
