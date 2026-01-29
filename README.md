@@ -285,7 +285,3 @@ resume: <file>
 
 * Uml Diagram
 ![alt text](umlDiagram.png)
-
-#   J o b P r o t a l 
- 
- 
